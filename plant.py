@@ -34,6 +34,7 @@ class PlantApp(tk.Tk):
         frame.tkraise()
 
 # ---------- Dashboard ----------
+
 class DashboardPage(tk.Frame):
     def __init__(self, parent, controller):
         super().__init__(parent, bg="#e8f6ef")
